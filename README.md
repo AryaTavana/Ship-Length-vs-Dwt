@@ -32,7 +32,7 @@ Each point represents one record. Several points overlap because ships can share
 | 300 to <350 | 34 | 228,805.15 |
 | 350 to <400 | 2 | 399,845.50 |
 
-Each group includes its lower limit and excludes its upper limit. For example, a 300 m ship belongs to the fourth group. The chart rounds the means to whole tonnes.
+Each group includes its lower limit and excludes its upper limit. For example, a 300 m ship belongs to the fourth group. On the chart, `[150, 200)` means 150 m up to but excluding 200 m.
 
 **Limits of the sample.** MetaCAD contributes its largest listed ships, while the other sources cover smaller vessels. There are no observations strictly between 245 and 290 m. The final group averages just two ships. These choices can affect the correlation and limit how well the results describe the world fleet. Beam, draft and hull form could help explain differences at similar lengths.
 
